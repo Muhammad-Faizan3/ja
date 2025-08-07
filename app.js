@@ -164,5 +164,3 @@
 // console.log("As Integer:", intNum);
 // console.log("As Float:", floatNum);
 // console.log("Multiplied by 2:", floatNum * 2);
-
-false
