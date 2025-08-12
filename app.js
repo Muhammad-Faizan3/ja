@@ -140,6 +140,7 @@
 //  console.log("Updated:", updated);
 
 // // Q19
+
 //   let rolls = [];
 // for (let i = 0; i < 10; i++) {
 //  let dice = Math.floor(Math.random() * 6) + 1;
